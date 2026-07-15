@@ -169,5 +169,3 @@ THM{LOGGED_IN_ADM1N1}
 
 **Mehdi Haidi**
 
-- TryHackMe: https://tryhackme.com/p/777iiddi
-- GitHub: https://github.com/777iiddi
