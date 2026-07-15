@@ -4,13 +4,6 @@
 
 Recruit is a web security room on TryHackMe that demonstrates how multiple vulnerabilities can be chained together to compromise a web application. During this assessment, I performed reconnaissance, identified hidden resources, exploited an SSRF vulnerability to disclose sensitive configuration data, leveraged SQL Injection to retrieve administrator credentials, and successfully obtained administrative access.
 
----
-
-## Room Information
-
-| Platform | Difficulty | Category |
-|----------|------------|----------|
-| TryHackMe | Easy | Web Security |
 
 ---
 
